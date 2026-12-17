@@ -1,8 +1,8 @@
-# The Tales · World bible
+# The Tales · Canon
 
 The Tales share one history. Historical and legendary kingdoms make treaties, trade and compete for land. Gods, curses and sacred objects can alter a succession or destroy a city. Most governments still depend on human institutions, and most households spend their lives beyond the reach of a trained magician.
 
-This bible describes the world across the Tales and includes author-level secrets. The numbered decisions give the fuller record. Geography and the chronology have their own references.
+This canon describes the world across the Tales and includes author-level secrets. The numbered decisions give the fuller record. Geography and the chronology have their own references.
 
 [Foundational decisions](The-Tales.html) · [Master chronology](Chronology.html) · [Political geography](Political-geography.html)
 
